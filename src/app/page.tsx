@@ -1,8 +1,6 @@
 import { CharacterSearch } from "@/components/rick-and-morty/character-search";
 import { getCharacterList } from "@/lib/rick-and-morty";
 
-export const revalidate = 60 * 60 * 24;
-
 export default async function HomePage() {
   const characters = await getCharacterList();
 
